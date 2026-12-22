@@ -71,6 +71,7 @@ Each release is tagged (`v0.37`, `v0.38`…). List tags with `git tag`. Check ou
 
 ## Author
 Leonardo Miguel dos Santos
+
 [![Linkedin](https://img.shields.io/badge/-LinkedIn/leomsantos-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/leomsantos/)](https://www.linkedin.com/in/leomsantos/)
 [![Gmail Badge](https://img.shields.io/badge/-leonardo@lmsdevs.com-D14836?style=flat-square&logo=Gmail&logoColor=white)](leonardo@lmsdevs.com)
 [![GitHub](https://img.shields.io/github/followers/LeoMSgit?label=follow&style=social)](https://github.com/LeoMSgit)
