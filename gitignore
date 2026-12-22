@@ -1,0 +1,32 @@
+# Ambiente e cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Dados e arquivos de candidatos
+anexos/
+uploads/
+*.sql
+*.dump
+*.sqlite
+*.sqlite3
+*.db
+
+# Segredos e configuracao local
+.env
+*.env
+*.key
+*.pem
+*.crt
+
+# Logs e exportacoes
+*.log
+logs/
+CentralRH_codigo*.txt
+
+# Sistema / editor
+Thumbs.db
+.vscode/
+.idea/

@@ -1,16 +1,16 @@
-# HR Hub — Recruitment & Selection
+# Central de RH — Recrutamento & Seleção
 
-Internal recruitment portal: job requisitions, approvals, candidates and talent pool, interviews, offers, reports, access logs and LGPD (Brazilian data protection) compliance.
+Portal interno de recrutamento: requisição de vagas, aprovações, candidatos e banco de talentos, entrevistas, propostas, relatórios, registro de acessos e LGPD.
 
-**Stack:** Python · NiceGUI · MySQL · Alembic · Caddy (HTTPS proxy, optional)
-**Languages:** Portuguese and English (selector in the interface). Dates in DD/MM/YYYY.
+**Stack:** Python · NiceGUI · MySQL · Alembic · Caddy (proxy HTTPS, opcional)
+**Idiomas:** Português e English (seletor na interface). Datas em DD/MM/AAAA.
 
-## Requirements
+## Requisitos
 - Python 3.11+
 - MySQL 8
 - Git
 
-## Installation
+## Instalação
 
 ```powershell
 git clone https://github.com/LeoMSgit/HR---Recruitment-Portal.git
@@ -20,20 +20,20 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-Create an empty MySQL database:
+Crie um banco vazio no MySQL:
 
 ```sql
 CREATE DATABASE centralrh CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
 ```
 
-Apply the migrations and create the Developer user:
+Aplique as migrações e crie o usuário Developer:
 
 ```powershell
 alembic upgrade head
 python criar_developer.py
 ```
 
-## Running
+## Executar
 
 ```powershell
 $env:RH_HOST = '127.0.0.1'
@@ -42,32 +42,32 @@ $env:RH_HTTPS = '0'
 python main.py
 ```
 
-Open http://127.0.0.1:8080. The MySQL password is requested at startup.
+Acesse http://127.0.0.1:8080. A senha do MySQL é pedida ao iniciar.
 
-To use Caddy (HTTPS), set `RH_HTTPS=1` and run Caddy with the `Caddyfile` in a second terminal.
+Com Caddy (HTTPS), use `RH_HTTPS=1` e rode o Caddy com o `Caddyfile` em outro terminal.
 
-## Environment variables
+## Variáveis de ambiente
 
-| Variable | Purpose | Default |
+| Variável | Uso | Padrão |
 |---|---|---|
-| `RH_HOST` | Listening address | `127.0.0.1` |
-| `RH_PORT` | Port | `8080` |
-| `RH_HTTPS` | `1` when behind Caddy (secure cookie) | `0` |
-| `RH_ANEXOS` | Folder for résumés and attachments | `./anexos` |
+| `RH_HOST` | Endereço de escuta | `127.0.0.1` |
+| `RH_PORT` | Porta | `8080` |
+| `RH_HTTPS` | `1` quando atrás do Caddy (cookie seguro) | `0` |
+| `RH_ANEXOS` | Pasta dos currículos e anexos | `./anexos` |
 
-## Project structure
-- `main.py` — application entry point
-- `core/` — session, permissions, business rules and portal modules
-- `db.py` — MySQL access layer
-- `migrations/` — Alembic migrations (0001 to 0017)
-- `traducoes/` — English translations
-- `tests/` — tests
+## Estrutura
+- `main.py` — inicialização
+- `core/` — sessão, permissões, regras e módulos do portal
+- `db.py` — acesso ao MySQL
+- `migrations/` — migrações Alembic (0001 a 0017)
+- `traducoes/` — textos em inglês
+- `tests/` — testes
 
-## Data
-This repository contains **code only**. Records are stored in MySQL and files in the `anexos/` folder, both excluded from Git.
+## Dados
+Este repositório contém **apenas o código**. Cadastros ficam no MySQL e arquivos na pasta `anexos/`, ambos fora do Git.
 
-## Versioning
-Each release is tagged (`v0.37`, `v0.38`…). List tags with `git tag`. Check out a version with `git checkout v0.37`.
+## Versionamento
+Cada versão recebe uma tag (`v0.37`, `v0.38`…). Para ver: `git tag`. Para voltar a uma versão: `git checkout v0.37`.
 
-## Author
+## Autoria
 HR&GA - IT Team | Leonardo Santos — leonardo@lmsdevs.com
