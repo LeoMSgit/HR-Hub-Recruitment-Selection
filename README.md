@@ -70,4 +70,4 @@ This repository contains **code only**. Records are stored in MySQL and files in
 Each release is tagged (`v0.37`, `v0.38`…). List tags with `git tag`. Check out a version with `git checkout v0.37`.
 
 ## Author
-HR&GA - IT Team | Leonardo Santos — leonardo@lmsdevs.com
+[Leonardo Santos — leonardo@lmsdevs.com](https://github.com/LeoMSgit)
