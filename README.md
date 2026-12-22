@@ -2,8 +2,9 @@
 
 Internal recruitment portal: job requisitions, approvals, candidates and talent pool, interviews, offers, reports, access logs and LGPD (Brazilian data protection) compliance.
 
-**Stack:** Python · NiceGUI · MySQL · Alembic · Caddy (HTTPS proxy, optional)
-**Languages:** Portuguese and English (selector in the interface). Dates in DD/MM/YYYY.
+**Stack:** Python | NiceGUI | MySQL | Alembic | Caddy (HTTPS proxy, optional)
+
+**Languages:** Portuguese and English (selector in the interface) - Dates in DD/MM/YYYY.
 
 ## Requirements
 - Python 3.11+
